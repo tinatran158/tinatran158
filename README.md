@@ -1,11 +1,11 @@
-## Hi there 👋
+## Hi there, I am Tina 👋
 
 <!--
 **tinatran158/tinatran158** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+Here are some ideas to get you started: [Univeristy] (https://ca.search.yahoo.com/search;_ylt=Awrji9GYR.BoAAIA.qfrFAx.;_ylc=X1MDMjExNDcyMTAwMwRfcgMyBGZyA21jYWZlZQRmcjIDc2ItdG9wBGdwcmlkA3k4dC4uMi5oUnRPSm5RWHEuNjdfSkEEbl9yc2x0AzAEbl9zdWdnAzEwBG9yaWdpbgNjYS5zZWFyY2gueWFob28uY29tBHBvcwMwBHBxc3RyAwRwcXN0cmwDMARxc3RybAMzBHF1ZXJ5A3RtdQR0X3N0bXADMTc1OTUyODg2Mg--?p=tmu&fr=mcafee&type=E211CA105G0&fr2=sb-top)
 
-- 🔭 I’m currently working on ...
+- 🔭 I’m currently working on
 - 🌱 I’m currently learning ...
 - 👯 I’m looking to collaborate on ...
 - 🤔 I’m looking for help with ...
